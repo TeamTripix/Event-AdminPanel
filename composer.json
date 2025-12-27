@@ -1,0 +1,20 @@
+{
+    "name": "admin/panel",
+    "description": "PHP Admin Panel",
+    "type": "project",
+    "require": {
+        "php": "^8.0",
+        "vlucas/phpdotenv": "^5.6",
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Admin"
+        }
+    ]
+}

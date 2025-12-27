@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteBase /
+
+# Protect dotfiles
+RewriteRule /\. - [F,L]
+
+# Route everything to index.php if not a file or directory
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L]
